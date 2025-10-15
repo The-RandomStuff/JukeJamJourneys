@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Juke Jam Journeys</title>
+    <link rel="icon" type="image/png" href="/logo/jukejamslogo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Password Protection Modal -->
+    <div id="passwordModal" class="modal">
+        <div class="modal-content">
+            <h2>Admin Access</h2>
+            <p>Enter password to continue</p>
+            <input type="password" id="passwordInput" placeholder="Password">
+            <button onclick="checkPassword()" class="btn btn-add">Enter</button>
+            <p id="passwordError" class="error-message"></p>
+        </div>
+    </div>
+
+    <div class="container" id="adminContent" style="display: none;">
+        <div class="admin-container">
+            <h1 class="admin-title">Admin Panel - Juke Jam Journeys</h1>
+
+            <!-- Background Customization Section -->
+            <div class="add-link-form">
+                <h3>Background Customization</h3>
+                <form id="backgroundForm">
+                    <div class="form-group">
+                        <label for="bgType">Background Type</label>
+                        <select id="bgType" required>
+                            <option value="gradient">Gradient</option>
+                            <option value="color">Solid Color</option>
+                            <option value="image">Image URL</option>
+                            <option value="video">Video URL</option>
+                        </select>
+                    </div>
+                    <div class="form-group" id="gradientFields">
+                        <label for="bgGradient">Gradient Colors</label>
+                        <input type="text" id="bgGradient" placeholder="e.g., #667eea, #764ba2">
+                    </div>
+                    <div class="form-group" id="colorField" style="display: none;">
+                        <label for="bgColor">Color</label>
+                        <input type="color" id="bgColor" value="#667eea">
+                    </div>
+                    <div class="form-group" id="imageField" style="display: none;">
+                        <label for="bgImage">Image URL</label>
+                        <input type="url" id="bgImage" placeholder="https://...">
+                    </div>
+                    <div class="form-group" id="videoField" style="display: none;">
+                        <label for="bgVideo">Video URL</label>
+                        <input type="url" id="bgVideo" placeholder="https://...">
+                        <small>Video will be darkened automatically</small>
+                    </div>
+                    <button type="submit" class="btn btn-add">Update Background</button>
+                </form>
+            </div>
+
+            <div class="admin-links-list" id="adminLinksList">
+                <!-- Links will be dynamically loaded here -->
+            </div>
+
+            <div class="add-link-form">
+                <h3>Add New Link</h3>
+                <form id="addLinkForm">
+                    <div class="form-group">
+                        <label for="linkName">Platform Name</label>
+                        <input type="text" id="linkName" required placeholder="e.g., YouTube">
+                    </div>
+                    <div class="form-group">
+                        <label for="linkUrl">URL</label>
+                        <input type="url" id="linkUrl" required placeholder="https://...">
+                    </div>
+                    <div class="form-group">
+                        <label for="linkIcon">Icon</label>
+                        <select id="linkIcon" required>
+                            <option value="youtube">YouTube</option>
+                            <option value="tiktok">TikTok</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="twitter">Twitter (X)</option>
+                            <option value="twitch">Twitch</option>
+                            <option value="spotify">Spotify</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="link">Other (Link Icon)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-add">Add Link</button>
+                </form>
+            </div>
+
+            <div class="back-link">
+                <a href="/">← Back to Main Page</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

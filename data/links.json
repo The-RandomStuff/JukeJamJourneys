@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "YouTube",
+    "url": "https://youtube.com/@jukejams",
+    "icon": "youtube",
+    "enabled": true
+  },
+  {
+    "id": 2,
+    "name": "TikTok",
+    "url": "https://tiktok.com/@jukejams",
+    "icon": "tiktok",
+    "enabled": true
+  },
+  {
+    "id": 3,
+    "name": "Instagram",
+    "url": "https://instagram.com/jukejams",
+    "icon": "instagram",
+    "enabled": true
+  },
+  {
+    "id": 5,
+    "name": "Twitch",
+    "url": "https://twitch.tv/jukejams",
+    "icon": "twitch",
+    "enabled": true
+  },
+  {
+    "id": 6,
+    "name": "Spotify",
+    "url": "https://open.spotify.com/user/jukejams",
+    "icon": "spotify",
+    "enabled": true
+  },
+  {
+    "id": 7,
+    "name": "Facebook",
+    "url": "https://facebook.com/jukejams",
+    "icon": "facebook",
+    "enabled": true
+  }
+]
